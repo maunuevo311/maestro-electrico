@@ -1,0 +1,14 @@
+{
+  "name": "@endpointservices/webcode-quickstart",
+  "main": "39cc369fe07120b9@1227.js",
+  "version": "1227.0.0",
+  "homepage": "https://observablehq.com/@endpointservices/webcode-quickstart",
+  "author": {
+    "name": "Endpoint Services",
+    "url": "https://observablehq.com/@endpointservices"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
